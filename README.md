@@ -118,15 +118,6 @@ Enterprise Penetration Testing & Red Team Methodology
 
 <br>
 
-## 📊 GitHub Stats
-
-<div align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=doummas&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=doummas&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=58a6ff" />
-</div>
-
-<br>
-
 ## 🌐 Connect
 
 <div align="center">
